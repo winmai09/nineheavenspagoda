@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  */
 @Mixin(InGameHud.class)
 public abstract class InGameHudMixin {
-    @Inject(method = "render", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "method_1753", at = @At("HEAD"), cancellable = true, remap = false)
     private void nhp$hideHudDuringCinematic(DrawContext context, RenderTickCounter tickCounter, CallbackInfo ci) {
         if (!CinematicCameraController.shouldHideHud()) return;
         MinecraftClient client = MinecraftClient.getInstance();
