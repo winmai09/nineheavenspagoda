@@ -27,7 +27,7 @@ public abstract class BipedEntityModelMixin<T extends LivingEntity> {
     @Shadow @Final public ModelPart hat;
     @Shadow @Final public ModelPart body;
 
-    @Inject(method = "setAngles(Lnet/minecraft/entity/LivingEntity;FFFFF)V", at = @At("TAIL"))
+    @Inject(method = "method_17087", at = @At("TAIL"), remap = false)
     private void nhp$poseCasterArm(T entity, float limbAngle, float limbDistance,
                                    float animationProgress, float headYaw, float headPitch, CallbackInfo ci) {
         if (!(entity instanceof AbstractClientPlayerEntity player)) return;
