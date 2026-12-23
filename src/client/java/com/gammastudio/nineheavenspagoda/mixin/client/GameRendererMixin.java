@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  */
 @Mixin(GameRenderer.class)
 public abstract class GameRendererMixin {
-    @Inject(method = "getFov", at = @At("RETURN"), cancellable = true)
+    @Inject(method = "method_3196", at = @At("RETURN"), cancellable = true, remap = false)
     private void nhp$applyCinematicFov(Camera camera, float tickDelta, boolean changingFov,
                                        CallbackInfoReturnable<Double> cir) {
         if (!CinematicCameraController.isActive()) return;
