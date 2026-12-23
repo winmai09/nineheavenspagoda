@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  */
 @Mixin(KeyboardInput.class)
 public abstract class KeyboardInputMixin extends Input {
-    @Inject(method = "tick", at = @At("TAIL"))
+    @Inject(method = "method_3129", at = @At("TAIL"), remap = false)
     private void nhp$suppressMovementDuringCinematic(boolean slowDown, float slowDownFactor, CallbackInfo ci) {
         if (!CinematicCameraController.isInputLocked()) return;
         this.pressingForward = false;
