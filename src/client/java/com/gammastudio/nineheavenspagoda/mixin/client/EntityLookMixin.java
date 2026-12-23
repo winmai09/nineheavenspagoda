@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  */
 @Mixin(Entity.class)
 public abstract class EntityLookMixin {
-    @Inject(method = "changeLookDirection", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "method_5872", at = @At("HEAD"), cancellable = true, remap = false)
     private void nhp$lockLookDuringCinematic(double cursorDeltaX, double cursorDeltaY, CallbackInfo ci) {
         if ((Object) this instanceof ClientPlayerEntity && CinematicCameraController.isCameraLocked()) {
             ci.cancel();
