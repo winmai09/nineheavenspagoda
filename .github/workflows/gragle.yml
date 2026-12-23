@@ -30,13 +30,11 @@ jobs:
           gradle-version: '8.10.2'
 
       - name: Build Fabric Mod JAR
-        run: |
-          cd nineheavenspagoda
-          gradle build --no-daemon
+        run: gradle build --no-daemon
 
       - name: Upload built JAR artifact
         uses: actions/upload-artifact@v4
         with:
           name: nineheavenspagoda-jar
-          path: nineheavenspagoda/build/libs/*.jar
+          path: build/libs/*.jar
           if-no-files-found: error
