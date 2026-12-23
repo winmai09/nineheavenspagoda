@@ -1,0 +1,152 @@
+{
+  "pagoda_summon": {
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/activate",
+        "pitch": 1.35,
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "subtitles.nineheavenspagoda.pagoda_summon"
+  },
+  "pagoda_float": {
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/ambient",
+        "pitch": 1.25,
+        "volume": 0.65
+      }
+    ]
+  },
+  "pagoda_expand": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/sonic_charge",
+        "pitch": 0.65,
+        "volume": 0.95
+      }
+    ]
+  },
+  "pagoda_bell_01": {
+    "sounds": [
+      {
+        "name": "minecraft:block/bell/use",
+        "pitch": 0.68,
+        "volume": 1.0
+      }
+    ]
+  },
+  "pagoda_bell_02": {
+    "sounds": [
+      {
+        "name": "minecraft:block/bell/use",
+        "pitch": 0.8,
+        "volume": 1.0
+      }
+    ]
+  },
+  "pagoda_bell_03": {
+    "sounds": [
+      {
+        "name": "minecraft:block/bell/use",
+        "pitch": 0.96,
+        "volume": 1.0
+      }
+    ]
+  },
+  "celestial_wind": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/elytra/flying",
+        "pitch": 0.55,
+        "volume": 0.55
+      }
+    ]
+  },
+  "cloud_opening": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/lightning_bolt/thunder",
+        "pitch": 0.55,
+        "volume": 0.75
+      }
+    ]
+  },
+  "dragon_roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/ender_dragon/growl",
+        "pitch": 0.85,
+        "volume": 0.85
+      }
+    ]
+  },
+  "formation_activate": {
+    "sounds": [
+      {
+        "name": "minecraft:block/conduit/activate",
+        "pitch": 1.15,
+        "volume": 0.95
+      }
+    ]
+  },
+  "sealing_charge": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/sonic_charge",
+        "pitch": 0.85,
+        "volume": 1.0
+      }
+    ]
+  },
+  "sealing_impact": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/sonic_boom",
+        "pitch": 0.65,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:entity/lightning_bolt/impact",
+        "pitch": 0.65,
+        "volume": 1.0
+      }
+    ]
+  },
+  "sealing_chains": {
+    "sounds": [
+      {
+        "name": "minecraft:block/chain/break",
+        "pitch": 0.85,
+        "volume": 0.85
+      }
+    ]
+  },
+  "pagoda_return": {
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/deactivate",
+        "pitch": 1.15,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ultimate_music": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "pitch": 0.95,
+        "volume": 0.65
+      }
+    ]
+  },
+  "voice_seal_thai": {
+    "sounds": [
+      {
+        "name": "minecraft:block/bell/resonate",
+        "pitch": 0.9,
+        "volume": 0.85
+      }
+    ]
+  }
+}

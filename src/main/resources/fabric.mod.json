@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "nineheavenspagoda",
+  "version": "${version}",
+  "name": "Nine Heavens Pagoda",
+  "description": "GAMMA STUDIO ancient Chinese Xianxia celestial artifact featuring a 45-second real-time colossal pagoda ultimate, 9 articulated golden dragons, octagonal lotus seals, and multiplayer sync.",
+  "authors": [
+    "GAMMA STUDIO"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/nineheavenspagoda/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.gammastudio.nineheavenspagoda.NineHeavensPagodaMod"
+    ],
+    "client": [
+      "com.gammastudio.nineheavenspagoda.client.NineHeavensPagodaClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "nineheavenspagoda.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.6.0"
+  },
+  "suggests": {
+    "sodium": "*",
+    "iris": "*",
+    "figura": "*"
+  }
+}
