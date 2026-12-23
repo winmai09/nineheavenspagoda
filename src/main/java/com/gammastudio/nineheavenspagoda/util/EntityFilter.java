@@ -51,7 +51,6 @@ public final class EntityFilter {
     public static boolean isValidCaptureTarget(Entity entity) {
         if (!(entity instanceof MobEntity mob)) return false;
         if (!mob.isAlive() || mob.isRemoved()) return false;
-        if (mob instanceof PlayerEntity) return false;
         if (isBoss(mob)) return false;
         if (mob instanceof TameableEntity tame && tame.isTamed()) return false;
         if (mob instanceof VillagerEntity) return false;
