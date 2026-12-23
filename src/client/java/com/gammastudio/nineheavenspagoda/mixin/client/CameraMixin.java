@@ -20,9 +20,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  */
 @Mixin(Camera.class)
 public abstract class CameraMixin {
-    @Shadow private boolean thirdPerson;
-    @Shadow protected abstract void setPos(double x, double y, double z);
-    @Shadow protected abstract void setRotation(float yaw, float pitch);
+    @Shadow(remap = false) private boolean field_18719; // thirdPerson
+    @Shadow(remap = false) protected abstract void method_19327(double x, double y, double z); // setPos
+    @Shadow(remap = false) protected abstract void method_19325(float yaw, float pitch); // setRotation
 
     @Inject(method = "method_19321", at = @At("TAIL"), remap = false)
     private void nhp$applyCinematicCamera(BlockView area, Entity focusedEntity, boolean thirdPerson,
@@ -43,8 +43,8 @@ public abstract class CameraMixin {
         float yaw = (float) (MathHelper.atan2(dir.z, dir.x) * (180.0 / Math.PI)) - 90.0f;
         float pitch = (float) -(MathHelper.atan2(dir.y, horiz) * (180.0 / Math.PI));
 
-        this.thirdPerson = true;
-        this.setPos(pos.x, pos.y, pos.z);
-        this.setRotation(yaw, pitch);
+        this.field_18719 = true;
+        this.method_19327(pos.x, pos.y, pos.z);
+        this.method_19325(yaw, pitch);
     }
 }
