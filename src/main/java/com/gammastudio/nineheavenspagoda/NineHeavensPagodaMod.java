@@ -155,8 +155,8 @@ public class NineHeavensPagodaMod implements ModInitializer {
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) ->
             UltimateManager.syncActiveToLateJoiner(handler.player));
 
-        ServerEntityWorldChangeEvents.AFTER_PLAYER_CHANGE_WORLD.register((player, origin, destination) ->
-            if (player.getServer() != null) UltimateManager.cancelForPlayer(player.getServer(), player.getUuid()));
+        ServerEntityWorldChangeEvents.AFTER_PLAYER_CHANGE_WORLD.register((player, origin, destination) -> {
+    if (player.getServer() != null) UltimateManager.cancelForPlayer(player.getServer(), player.getUuid());});
 
         ServerLifecycleEvents.SERVER_STOPPING.register(UltimateManager::cleanupAll);
 
